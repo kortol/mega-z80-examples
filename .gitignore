@@ -1,0 +1,22 @@
+# generated outputs
+**/build/
+**/dist/
+*.bin
+*.com
+*.lst
+*.log
+*.map
+*.rel
+*.sym
+*.smap
+
+# local temp
+.tmp/
+**/.tmp/
+*.tmp_*
+**/.tmp_*
+
+# local tooling
+.vscode/
+!.vscode/launch.json
+!.vscode/tasks.json

@@ -1,0 +1,9 @@
+pixelOff:
+;(B,C) is (x,y)
+
+  call getpixelloc
+  ret nc            ;Exit if the coordinates are out-of-bounds
+  cpl
+  and (hl)
+  ld (hl),a
+  ret
