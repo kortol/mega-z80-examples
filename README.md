@@ -9,7 +9,7 @@
 - `hello-msx/`
   - MSX 向けの小さな動作サンプル
 - `bbcbasic-z80/`
-  - 大きめの実ファイル検証用
+  - 上流 [`jblang/bbcbasic-z80`](https://github.com/jblang/bbcbasic-z80) 由来の実ファイル検証用
 
 ## Regression / Compatibility Inputs
 
@@ -32,3 +32,9 @@
 
 - `src/` や原本入力は追跡する
 - `build/`, `dist/`, `.rel`, `.bin`, `.map`, `.sym` などの生成物は原則追跡しない
+
+## Upstream Sync
+
+- `bbcbasic-z80/` は upstream source を置くディレクトリとして扱う
+- 再同期するときは `tools/sync-bbcbasic-z80.ps1` を実行する
+- `bbcbasic-z80/README.md` は upstream 由来なので、ローカル運用メモはこの README 側へ書く

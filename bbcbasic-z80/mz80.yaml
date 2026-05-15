@@ -1,0 +1,70 @@
+version: 1
+project:
+  defaultTarget: bbcbasic
+  clean:
+    files:
+      - bbcbasic.com
+      - bbcbasic.com.dmp
+      - bbcbasic.log
+      - bbcbasic.map
+      - bbcbasic.smap
+      - bbcbasic.sym
+      - cpm.lst
+      - cpm.rel
+      - cpm.smap
+      - cpm.sym
+      - eval.lst
+      - eval.rel
+      - eval.smap
+      - eval.sym
+      - exec.lst
+      - exec.rel
+      - exec.smap
+      - exec.sym
+      - fpp.lst
+      - fpp.rel
+      - fpp.smap
+      - fpp.sym
+      - hardware.lst
+      - hardware.rel
+      - hardware.smap
+      - hardware.sym
+      - main.lst
+      - main.rel
+      - main.smap
+      - main.sym
+      - ram.lst
+      - ram.rel
+      - ram.smap
+      - ram.sym
+targets:
+  bbcbasic:
+    output: bbcbasic.com
+    modules:
+      - source: main.asm
+        object: main.rel
+      - source: exec.asm
+        object: exec.rel
+      - source: eval.asm
+        object: eval.rel
+      - source: fpp.asm
+        object: fpp.rel
+      - source: hardware.asm
+        object: hardware.rel
+      - source: cpm.asm
+        object: cpm.rel
+      - source: ram.asm
+        object: ram.rel
+    as:
+      sym: true
+      lst: true
+      smap: true
+    link:
+      com: true
+      map: true
+      sym: true
+      smap: true
+      log: true
+    debug:
+      cpm: true
+      cpmInteractive: true

@@ -1,0 +1,38 @@
+version: 1
+project:
+  defaultTarget: hello
+  clean:
+    files:
+      - build/bdos.lst
+      - build/bdos.rel
+      - build/bdos.smap
+      - build/bdos.sym
+      - build/hello.com
+      - build/hello.com.dmp
+      - build/hello.log
+      - build/hello.lst
+      - build/hello.map
+      - build/hello.rel
+      - build/hello.smap
+      - build/hello.sym
+targets:
+  hello:
+    output: build/hello.com
+    modules:
+      - source: src/bdos.asm
+        object: build/bdos.rel
+      - source: src/hello.asm
+        object: build/hello.rel
+    as:
+      sym: true
+      lst: true
+      smap: true
+    link:
+      com: true
+      map: true
+      sym: true
+      smap: true
+      log: true
+    debug:
+      cpm: true
+      cpmInteractive: true
